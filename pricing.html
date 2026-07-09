@@ -20,14 +20,21 @@
         .compare-table td.highlight { background: rgba(26,107,255,0.04); }
         .compare-table th.highlight { background: var(--primary); color: #fff; }
         @media (max-width: 1024px) { .pricing-grid-3 { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }
-        @media (max-width: 768px) { .pricing-grid-3 { max-width: 100%; } }
+        @media (max-width: 768px) {
+            .pricing-grid-3 { max-width: 100%; }
+            .compare-table { min-width: auto; table-layout: fixed; }
+            .compare-table th, .compare-table td { padding: 8px 4px; font-size: 0.68rem; }
+            .compare-table th span { font-size: 0.6rem !important; }
+            .compare-table th:first-child, .compare-table td:first-child { width: 40%; padding-left: 6px; }
+            .compare-table th:not(:first-child), .compare-table td:not(:first-child) { width: 20%; }
+        }
     </style>
 </head>
 <body>
 <div id="navbar-placeholder"></div>
 
 <!-- Page Hero -->
-<section class="page-hero pt-nav" aria-label="Pricing hero">
+<section class="page-hero pt-nav hero-pricing" aria-label="Pricing hero">
     <div class="container page-hero-content">
         <div class="section-badge animate-on-scroll" style="margin-bottom:16px;justify-content:center;"><i class="fas fa-tag"></i> Pricing Plans</div>
         <h1 class="animate-on-scroll delay-1">Transparent Pricing,<br><span style="color:#4D8FFF;">Zero Surprises</span></h1>
@@ -265,7 +272,7 @@
                 <div class="testimonial-stars">
                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                 </div>
-                <p class="testimonial-text">"Sarah was incredibly patient with me. I had tried other schools before but DriveReady's structured approach made all the difference. The dashboard to track my progress was a great touch!"</p>
+                <p class="testimonial-text">"Sarah was incredibly patient with me. I had tried other schools before but DriveReady's made all the difference. The dashboard to track my progress was a great touch!"</p>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar"><img src="assets/student_2.png" alt="Aisha Patel"></div>
                     <div class="testimonial-author-info">

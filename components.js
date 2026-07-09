@@ -23,21 +23,23 @@
     ];
 
     const FOOTER_QUICK_LINKS = [
+        { label: 'Home', href: 'index.html' },
+        { label: 'Home 2', href: 'home2.html' },
         { label: 'About Us', href: 'about.html' },
-        { label: 'Our Services', href: 'services.html' },
-        { label: 'Meet Instructors', href: 'instructors.html' },
+        { label: 'Services', href: 'services.html' },
+        { label: 'Pricing', href: 'pricing.html' },
         { label: 'License Process', href: 'license-process.html' },
-        { label: 'Pricing Plans', href: 'pricing.html' },
-        { label: 'Contact Us', href: 'contact.html' },
+        { label: 'Contact', href: 'contact.html' },
     ];
 
     const FOOTER_STUDENT_LINKS = [
-        { label: 'Student Login', href: 'login.html' },
-        { label: 'Create Account', href: 'signup.html' },
-        { label: 'Student Dashboard', href: 'dashboard.html' },
-        { label: 'Book a Lesson', href: 'dashboard.html' },
+        { label: 'Sign In', href: 'login.html' },
+        { label: 'Register', href: 'signup.html' },
+        { label: 'Dashboard', href: 'dashboard.html' },
         { label: 'Coming Soon', href: 'coming-soon.html' },
         { label: '404 Page', href: '404.html' },
+        { label: 'FAQ', href: 'about.html#faq' },
+        { label: 'Privacy Policy', href: '#' },
     ];
 
     const SOCIAL_LINKS = [
@@ -99,9 +101,9 @@
 
                 <div class="nav-actions">
                     <button class="nav-icon-btn" id="nav-theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle dark mode">
-                        <i class="fas fa-moon" id="nav-theme-icon"></i>
+                        <i class="fas fa-moon nav-theme-icon"></i>
                     </button>
-                    <button class="nav-icon-btn" id="nav-rtl-btn" onclick="toggleRTL()" aria-label="Toggle RTL" title="Toggle RTL/LTR" style="font-size:0.68rem;font-weight:800;">LTR</button>
+                    <button class="nav-icon-btn nav-rtl-btn" id="nav-rtl-btn" onclick="toggleRTL()" aria-label="Toggle RTL" title="Toggle RTL/LTR" style="font-size:0.68rem;font-weight:800;">LTR</button>
                     <a href="login.html" class="btn btn-ghost btn-sm" id="nav-signin-btn">Sign In</a>
                     <a href="dashboard.html" class="btn btn-primary btn-sm btn-shine" id="nav-book-btn">Dashboard</a>
                     <button class="nav-hamburger" id="nav-hamburger" onclick="toggleMobileNav()" aria-label="Toggle menu">
@@ -117,7 +119,14 @@
             </div>
             <div class="nav-mobile-actions">
                 <a href="login.html" class="btn btn-ghost btn-full" style="margin-bottom:8px;">Sign In</a>
-                <a href="dashboard.html" class="btn btn-primary btn-full btn-shine">Dashboard</a>
+                <a href="dashboard.html" class="btn btn-primary btn-full btn-shine" style="margin-bottom:16px;">Dashboard</a>
+                
+                <div class="nav-mobile-toggles">
+                    <button class="nav-icon-btn nav-rtl-btn" onclick="toggleRTL()" aria-label="Toggle RTL" title="Toggle RTL/LTR" style="font-size:0.68rem;font-weight:800;">LTR</button>
+                    <button class="nav-icon-btn" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle dark mode">
+                        <i class="fas fa-moon nav-theme-icon"></i>
+                    </button>
+                </div>
             </div>
         </div>`;
 
@@ -156,7 +165,7 @@
             <div class="footer-container">
                 <div class="footer-grid">
                     <div class="footer-brand">
-                        <a href="index.html" class="nav-logo" style="margin-bottom:0;">
+                        <a href="index.html" class="nav-logo" style="margin-bottom:12px;">
                             ${LOGO_SVG_DARK_BG}
                             <span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:800;color:#fff;letter-spacing:-0.03em;">Drive<span style="color:#4D8FFF;">Ready</span></span>
                         </a>
@@ -170,41 +179,38 @@
                     </div>
 
                     <div class="footer-col">
-                        <h4>Student Portal</h4>
+                        <h4>Support</h4>
                         <ul>${studentLinksHTML}</ul>
                     </div>
 
-                    <div class="footer-col">
-                        <h4>Contact Info</h4>
-                        <div class="footer-contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>${ADDRESS}</span>
+                    <div class="footer-newsletter-card">
+                        <div class="newsletter-title-wrap">
+                            <span class="newsletter-dot"></span>
+                            <h4>Stay Updated</h4>
                         </div>
-                        <div class="footer-contact-item">
-                            <i class="fas fa-phone-alt"></i>
-                            <a href="tel:+15552478900" style="color:inherit;">${PHONE}</a>
-                        </div>
-                        <div class="footer-contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <a href="mailto:hello@driveready.com" style="color:inherit;">${EMAIL}</a>
-                        </div>
-                        <div class="footer-contact-item">
-                            <i class="fas fa-clock"></i>
-                            <span>Mon–Sat: 8AM – 7PM</span>
-                        </div>
+                        <p>Get exclusive updates, driving tips & session alerts.</p>
+                        <form class="footer-newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                            <input type="email" placeholder="Your email address" required class="newsletter-input">
+                            <button type="submit" class="btn btn-primary btn-shine btn-full" style="padding:10px 16px;text-transform:uppercase;font-size:0.78rem;letter-spacing:0.06em;font-weight:700;">Subscribe</button>
+                        </form>
                     </div>
                 </div>
 
                 <div class="footer-bottom">
                     <p>© ${CURRENT_YEAR} ${BRAND_NAME} Driving School. All rights reserved.</p>
-                    <div class="footer-bottom-links">
-                        <a href="404.html">404 Page</a>
-                        <a href="coming-soon.html">Coming Soon</a>
-                        <a href="#">Privacy Policy</a>
-                        <a href="#">Terms of Service</a>
+                    <div class="footer-bottom-info">
+                        <a href="tel:+15552478900"><i class="fas fa-phone-alt" style="margin-right:5px;color:#4D8FFF;"></i> ${PHONE}</a>
+                        <span class="divider">|</span>
+                        <a href="#">Privacy</a>
+                        <span class="divider">|</span>
+                        <a href="#">Terms</a>
                     </div>
                 </div>
             </div>
+            <!-- Back to top button -->
+            <button onclick="window.scrollTo({top:0, behavior:'smooth'})" class="back-to-top-btn" id="back-to-top-btn" aria-label="Back to top" title="Back to top">
+                <i class="fas fa-chevron-up"></i>
+            </button>
         </footer>`;
 
         const placeholder = document.getElementById('footer-placeholder');
@@ -212,6 +218,14 @@
             placeholder.innerHTML = footerHTML;
         } else {
             document.body.insertAdjacentHTML('beforeend', footerHTML);
+        }
+
+        // Initialize back to top button behavior
+        const backToTopBtn = document.getElementById('back-to-top-btn');
+        if (backToTopBtn) {
+            window.addEventListener('scroll', () => {
+                backToTopBtn.classList.toggle('visible', window.scrollY > 300);
+            });
         }
     }
 
@@ -234,9 +248,9 @@
     };
 
     function updateThemeIcon(isDark) {
-        const icons = document.querySelectorAll('#nav-theme-icon');
+        const icons = document.querySelectorAll('.nav-theme-icon');
         icons.forEach(i => {
-            i.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+            i.className = isDark ? 'fas fa-sun nav-theme-icon' : 'fas fa-moon nav-theme-icon';
         });
     }
 
@@ -250,7 +264,7 @@
     };
 
     function updateRTLLabel() {
-        const btns = document.querySelectorAll('#nav-rtl-btn');
+        const btns = document.querySelectorAll('.nav-rtl-btn');
         const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
         btns.forEach(b => b.textContent = isRTL ? 'RTL' : 'LTR');
     }

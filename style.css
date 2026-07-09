@@ -430,6 +430,33 @@ input, textarea, select, button {
     margin-top: 8px;
 }
 
+.nav-mobile-toggles {
+    display: flex;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    margin-top: 8px;
+}
+
+.nav-mobile-toggles .nav-icon-btn {
+    flex: 1;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.nav-mobile-toggles .nav-icon-btn:hover {
+    background: var(--primary-subtle);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
 /* ============================================
    FOOTER
    ============================================ */
@@ -552,6 +579,132 @@ input, textarea, select, button {
 
 .footer-bottom-links a:hover { color: var(--primary-light); }
 
+/* Footer Newsletter Card */
+.footer-newsletter-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.newsletter-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.newsletter-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--primary);
+    display: inline-block;
+}
+
+.footer-newsletter-card h4 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin: 0;
+}
+
+.footer-newsletter-card p {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.55);
+    line-height: 1.5;
+    margin: 0 0 6px;
+}
+
+.footer-newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.newsletter-input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.04);
+    color: #fff;
+    font-size: 0.82rem;
+    transition: var(--transition);
+}
+
+.newsletter-input:focus {
+    border-color: var(--primary);
+    background: rgba(255, 255, 255, 0.08);
+    outline: none;
+}
+
+.newsletter-input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+/* Floating Back to Top Button */
+.back-to-top-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    box-shadow: 0 4px 16px rgba(26, 107, 255, 0.35);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 999;
+}
+
+.back-to-top-btn.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top-btn:hover {
+    background: var(--primary-light);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(26, 107, 255, 0.45);
+}
+
+/* Bottom bar info alignment */
+.footer-bottom-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-bottom-info a {
+    color: rgba(255, 255, 255, 0.35);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-bottom-info a:hover {
+    color: var(--primary-light);
+}
+
+.footer-bottom-info .divider {
+    color: rgba(255, 255, 255, 0.15);
+}
+
 /* ============================================
    SECTIONS & LAYOUT
    ============================================ */
@@ -657,9 +810,30 @@ input, textarea, select, button {
 .page-hero {
     padding: 120px 0 72px;
     background: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-light) 100%);
+    background-size: cover;
+    background-position: center;
     position: relative;
     overflow: hidden;
     text-align: center;
+}
+
+.page-hero.hero-about {
+    background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/about_team.png');
+}
+.page-hero.hero-services {
+    background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/banner_services.png');
+}
+.page-hero.hero-instructors {
+    background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/hero_home1.png');
+}
+.page-hero.hero-license {
+    background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/license_process.png');
+}
+.page-hero.hero-pricing {
+    background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/banner_pricing.png');
+}
+.page-hero.hero-contact {
+    background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/contact_bg.png');
 }
 
 .page-hero::before {
@@ -836,9 +1010,9 @@ textarea.form-input {
 }
 
 .auth-top-icons {
-    position: fixed;
-    top: 20px;
-    right: 20px;
+    position: absolute;
+    top: 8px;
+    right: 8px;
     display: flex;
     gap: 8px;
     z-index: 100;
@@ -888,6 +1062,7 @@ textarea.form-input {
 .auth-logo {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 10px;
     margin-bottom: 28px;
     text-decoration: none;
@@ -909,12 +1084,14 @@ textarea.form-input {
     font-weight: 800;
     color: var(--text-dark);
     margin-bottom: 6px;
+    text-align: center;
 }
 
 .auth-subtitle {
     font-size: 0.875rem;
     color: var(--text-muted);
     margin-bottom: 28px;
+    text-align: center;
 }
 
 .auth-row {
@@ -1080,7 +1257,7 @@ textarea.form-input {
 .mb-32 { margin-bottom: 32px; }
 .mb-48 { margin-bottom: 48px; }
 
-.pt-nav { padding-top: var(--nav-height); }
+.pt-nav { padding-top: calc(var(--nav-height) + 48px); }
 
 /* ============================================
    DASHBOARD STYLES
@@ -1203,6 +1380,7 @@ textarea.form-input {
 }
 
 .dash-main { 
+    height: 100vh;
     overflow-y: auto; 
     display: flex; 
     flex-direction: column;
@@ -1271,6 +1449,7 @@ textarea.form-input {
     font-family: 'Plus Jakarta Sans', sans-serif;
     transition: var(--transition);
     position: relative;
+    flex-shrink: 0;
 }
 
 .dash-icon-btn:hover {
@@ -1311,6 +1490,7 @@ textarea.form-input {
     cursor: pointer;
     border: 2px solid var(--border);
     transition: var(--transition);
+    flex-shrink: 0;
 }
 
 .dash-avatar:hover { border-color: var(--primary); transform: scale(1.05); }
@@ -1422,9 +1602,11 @@ textarea.form-input {
     font-weight: 700;
     display: flex;
     align-items: center;
-    gap: 3px;
-    padding: 3px 8px;
+    gap: 4px;
+    padding: 4px 10px;
     border-radius: var(--radius-full);
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 /* Dashboard tab content */
@@ -1444,7 +1626,8 @@ textarea.form-input {
 
 .dash-mobile-drawer {
     position: fixed;
-    inset-y: 0;
+    top: 0;
+    bottom: 0;
     left: 0;
     width: 280px;
     background: var(--secondary);
@@ -1554,6 +1737,12 @@ textarea.form-input {
 /* ============================================
    TESTIMONIALS
    ============================================ */
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
 
 .testimonial-card {
     background: var(--surface);
@@ -1671,6 +1860,18 @@ textarea.form-input {
 /* ============================================
    INSTRUCTOR CARD
    ============================================ */
+
+.instructors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.instructors-main-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
 
 .instructor-card {
     background: var(--surface);
@@ -1925,11 +2126,56 @@ textarea.form-input {
     .dash-layout { grid-template-columns: 240px 1fr; }
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 1200px) {
+    /* Collapsed mobile navbar trigger */
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .nav-actions { margin-left: auto; }
+    
+    /* Hide desktop-only nav actions when collapsed menu is visible */
+    .nav-actions #nav-theme-btn,
+    .nav-actions #nav-rtl-btn,
+    .nav-actions #nav-signin-btn,
+    .nav-actions #nav-book-btn {
+        display: none !important;
+    }
+}
+
+@media (max-width: 1024px) {
     .dash-layout { grid-template-columns: 1fr; height: auto; overflow: visible; }
     .dash-sidebar { display: none; }
     .dash-main { min-height: 100vh; }
     .dash-content { padding: 20px 16px; }
+    #mobile-menu-btn {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .instructors-grid { grid-template-columns: repeat(2, 1fr); }
+    .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+    .instructors-main-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* Center-align odd final card when grid collapses to 2-columns */
+    .instructors-grid > *:last-child:nth-child(odd),
+    .testimonials-grid > *:last-child:nth-child(odd),
+    .instructors-main-grid > *:last-child:nth-child(odd) {
+        grid-column: 1 / span 2;
+        width: 100%;
+        justify-self: center;
+        margin: 0 auto;
+    }
+
+    .instructors-grid > *:last-child:nth-child(odd),
+    .testimonials-grid > *:last-child:nth-child(odd) {
+        max-width: calc(50% - 12px);
+    }
+
+    .instructors-main-grid > *:last-child:nth-child(odd) {
+        max-width: calc(50% - 14px);
+    }
 }
 
 /* ============================================
@@ -1939,10 +2185,11 @@ textarea.form-input {
 @media (max-width: 768px) {
     :root { --nav-height: 64px; }
 
-    .nav-links { display: none; }
-    .nav-hamburger { display: flex; }
-    .nav-actions .btn { display: none; }
-    .nav-actions .btn.btn-primary { display: inline-flex; padding: 9px 18px; font-size: 0.8rem; }
+    .instructors-grid,
+    .testimonials-grid,
+    .instructors-main-grid {
+        grid-template-columns: 1fr;
+    }
 
     .section { padding: 64px 0; }
     .section-lg { padding: 72px 0; }
@@ -1954,6 +2201,7 @@ textarea.form-input {
 
     .section-header { margin-bottom: 40px; }
 
+    .auth-page { align-items: flex-start !important; padding-top: 70px !important; }
     .auth-card { padding: 28px 24px; }
 
     .pricing-card { padding: 28px 24px; }
@@ -2034,14 +2282,13 @@ textarea.form-input {
 .coming-soon-page {
     min-height: 100vh;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
+    flex-direction: column;
+    padding: 48px 24px;
     position: relative;
-    overflow: hidden;
+    overflow-y: auto;
 }
 
-.coming-soon-content { position: relative; z-index: 2; width: 100%; display: flex; align-items: center; justify-content: center; }
+.coming-soon-content { position: relative; z-index: 2; width: 100%; margin: auto; display: flex; align-items: center; justify-content: center; }
 
 /* ============================================
    HELPERS

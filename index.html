@@ -433,19 +433,7 @@
 
         .how-step p { font-size: 0.83rem; color: var(--text-muted); line-height: 1.6; }
 
-        /* Instructors preview */
-        .instructors-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-        }
 
-        /* Testimonials */
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-        }
 
         /* Stats section */
         .stats-section {
@@ -496,8 +484,6 @@
             .why-grid { grid-template-columns: 1fr; gap: 40px; }
             .how-steps { grid-template-columns: repeat(2, 1fr); }
             .how-steps::before { display: none; }
-            .instructors-grid { grid-template-columns: repeat(2, 1fr); }
-            .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
             .stats-grid { grid-template-columns: repeat(2, 1fr); }
         }
 
@@ -506,13 +492,17 @@
             .hero-right { padding: 0 16px 48px; }
             .features-strip-grid { grid-template-columns: 1fr; }
             .how-steps { grid-template-columns: 1fr; }
-            .instructors-grid { grid-template-columns: 1fr; }
-            .testimonials-grid { grid-template-columns: 1fr; }
             .stats-grid { grid-template-columns: repeat(2, 1fr); }
             .packages-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 420px) {
+            .hero-eyebrow {
+                font-size: 0.65rem;
+                padding: 4px 10px;
+                letter-spacing: 0.04em;
+                white-space: nowrap;
+            }
             .hero-title { font-size: 2rem; }
             .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
         }
@@ -548,7 +538,7 @@
             </div>
             <div class="hero-stat-item">
                 <div class="hero-stat-number">96%</div>
-                <div class="hero-stat-label">First-Time Pass Rate</div>
+                <div class="hero-stat-label">1st-Time Pass Rate</div>
             </div>
             <div class="hero-stat-item">
                 <div class="hero-stat-number">12+</div>
@@ -628,7 +618,7 @@
                 <img src="assets/lesson_beginner.png" alt="Beginner driving lesson in parking lot" class="why-img" loading="lazy">
                 <div class="why-float">
                     <div class="why-float-num">96%</div>
-                    <div class="why-float-label">First-Time<br>Pass Rate</div>
+                    <div class="why-float-label">1st-Time<br>Pass Rate</div>
                 </div>
             </div>
 
@@ -682,7 +672,7 @@
             </div>
             <div class="stats-item animate-on-scroll delay-1">
                 <div class="stats-number"><span class="counter-num" data-target="96">0</span>%</div>
-                <div class="stats-label">First-Time Pass Rate</div>
+                <div class="stats-label">1st-Time Pass Rate</div>
             </div>
             <div class="stats-item animate-on-scroll delay-2">
                 <div class="stats-number"><span class="counter-num" data-target="18">0</span></div>
@@ -894,7 +884,7 @@
                 <div class="testimonial-stars">
                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                 </div>
-                <p class="testimonial-text">"Sarah was incredibly patient with me. I had tried other schools before but DriveReady's structured approach made all the difference. The dashboard to track my progress was a great touch!"</p>
+                <p class="testimonial-text">"Sarah was patient with me. I had tried other schools before but DriveReady's made all the difference. This used to track my progress was a great touch!"</p>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar"><img src="assets/student_2.png" alt="Aisha Patel"></div>
                     <div class="testimonial-author-info">
