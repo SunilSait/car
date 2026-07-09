@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="root-html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DriveReady Driving Lessons — Explore our Beginner, Standard, Intensive, and Advanced driving lesson packages. Flexible scheduling and certified instructors.">
+    <title>Driving Lessons & Services | DriveReady</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none'%3E%3Ccircle cx='50' cy='50' r='46' stroke='%231A6BFF' stroke-width='5'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%231A6BFF'/%3E%3Cline x1='50' y1='40' x2='50' y2='10' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='25' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='75' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .service-hero-img { width:100%; aspect-ratio:16/6; object-fit:cover; border-radius:var(--radius-2xl); margin-bottom:64px; }
+        .service-card { background:var(--surface); border:1.5px solid var(--border); border-radius:var(--radius-xl); overflow:hidden; transition:var(--transition); }
+        .service-card:hover { border-color:var(--primary); box-shadow:var(--shadow-primary); transform:translateY(-4px); }
+        .service-img { width:100%; aspect-ratio:16/9; object-fit:cover; }
+        .service-body { padding:28px; }
+        .service-tag { display:inline-flex; align-items:center; gap:6px; background:var(--primary-subtle); color:var(--primary); border-radius:var(--radius-full); padding:4px 12px; font-size:0.72rem; font-weight:700; font-family:'Plus Jakarta Sans',sans-serif; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:12px; }
+        .service-title { font-family:'Plus Jakarta Sans',sans-serif; font-size:1.15rem; font-weight:800; color:var(--text-dark); margin-bottom:8px; }
+        .service-desc { font-size:0.875rem; color:var(--text-muted); line-height:1.65; margin-bottom:18px; }
+        .service-features { display:flex; flex-direction:column; gap:8px; margin-bottom:20px; }
+        .service-feature { display:flex; align-items:center; gap:8px; font-size:0.83rem; color:var(--text-body); }
+        .service-feature i { color:var(--success); font-size:0.75rem; flex-shrink:0; }
+        .service-price { font-family:'Plus Jakarta Sans',sans-serif; font-size:1.5rem; font-weight:800; color:var(--text-dark); margin-bottom:16px; }
+        .service-price small { font-size:0.8rem; font-weight:400; color:var(--text-muted); }
+        .addon-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+        .addon-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-xl); padding:24px; display:flex; align-items:flex-start; gap:16px; transition:var(--transition); }
+        .addon-card:hover { border-color:var(--primary); box-shadow:var(--shadow-sm); }
+        .addon-icon { width:44px; height:44px; border-radius:var(--radius-md); background:var(--primary-subtle); color:var(--primary); display:flex; align-items:center; justify-content:center; font-size:1rem; flex-shrink:0; }
+        @media (max-width:1024px) { .addon-grid { grid-template-columns:repeat(2,1fr); } }
+        @media (max-width:768px) { .service-hero-img { aspect-ratio:16/8; } .addon-grid { grid-template-columns:1fr; } }
+    </style>
+</head>
+<body>
+<div id="navbar-placeholder"></div>
+
+<!-- Page Hero -->
+<section class="page-hero pt-nav" aria-label="Services hero">
+    <div class="container page-hero-content">
+        <div class="section-badge animate-on-scroll" style="margin-bottom:16px;justify-content:center;"><i class="fas fa-car-side"></i> Our Services</div>
+        <h1 class="animate-on-scroll delay-1">Driving Lessons Tailored<br><span style="color:#4D8FFF;">to Your Level</span></h1>
+        <p class="animate-on-scroll delay-2">From first-time learners to experienced drivers refreshing skills — we have the right lesson package for you.</p>
+        <div class="page-hero-breadcrumb animate-on-scroll delay-3">
+            <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> <span>Services</span>
+        </div>
+    </div>
+</section>
+
+<!-- Service Banner -->
+<section class="section-sm" aria-label="Services overview">
+    <div class="container">
+        <img src="assets/banner_services.png" alt="Driving lesson packages overview — classroom, road, and parking practice" class="service-hero-img animate-on-scroll" loading="lazy">
+    </div>
+</section>
+
+<!-- Lesson Packages -->
+<section class="section" style="padding-top:0;" aria-labelledby="packages-heading">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge animate-on-scroll"><i class="fas fa-layer-group"></i> Lesson Packages</div>
+            <h2 id="packages-heading" class="animate-on-scroll delay-1">Choose Your Learning Path</h2>
+            <p class="animate-on-scroll delay-2">All packages include online booking, progress tracking, and access to the student dashboard.</p>
+        </div>
+
+        <div class="grid-2">
+            <div class="service-card animate-on-scroll">
+                <img src="assets/lesson_beginner.png" alt="Beginner driving lesson in parking lot" class="service-img" loading="lazy">
+                <div class="service-body">
+                    <div class="service-tag"><i class="fas fa-seedling"></i> Beginner</div>
+                    <h3 class="service-title">Starter Package — 10 Hours</h3>
+                    <p class="service-desc">The perfect introduction for absolute beginners. We'll start in a controlled environment and gradually build your confidence on real roads.</p>
+                    <div class="service-features">
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> 10 one-hour driving lessons</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Parking lot fundamentals & vehicle controls</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Residential street driving</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Basic parking techniques</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Student dashboard & progress tracking</div>
+                    </div>
+                    <div class="service-price"><sup style="font-size:0.9rem;vertical-align:top;margin-top:4px;">$</sup>189 <small>/ package</small></div>
+                    <a href="login.html" class="btn btn-secondary btn-full" id="beginner-book-btn">Book Starter Package</a>
+                </div>
+            </div>
+
+            <div class="service-card animate-on-scroll delay-1">
+                <img src="assets/hero_home1.png" alt="Standard driving lesson with instructor on road" class="service-img" loading="lazy">
+                <div class="service-body">
+                    <div class="service-tag" style="background:rgba(26,107,255,0.15);color:var(--primary);"><i class="fas fa-road"></i> Most Popular</div>
+                    <h3 class="service-title">Standard Package — 25 Hours</h3>
+                    <p class="service-desc">Our most popular program, covering everything from city streets to highway driving, with dedicated road test preparation sessions.</p>
+                    <div class="service-features">
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> 25 one-hour driving lessons</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> City driving, roundabouts & intersections</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Highway & freeway merging</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Road test preparation sessions</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> 1 mock road test included</div>
+                    </div>
+                    <div class="service-price"><sup style="font-size:0.9rem;vertical-align:top;margin-top:4px;">$</sup>389 <small>/ package</small></div>
+                    <a href="login.html" class="btn btn-primary btn-full btn-shine" id="standard-book-btn2">Book Standard Package</a>
+                </div>
+            </div>
+
+            <div class="service-card animate-on-scroll delay-2">
+                <img src="assets/lesson_advanced.png" alt="Advanced highway driving lesson" class="service-img" loading="lazy">
+                <div class="service-body">
+                    <div class="service-tag"><i class="fas fa-trophy"></i> Full Program</div>
+                    <h3 class="service-title">Complete Package — 45 Hours</h3>
+                    <p class="service-desc">The comprehensive licensing program covering every driving environment including night driving, adverse weather, and 3 full mock road tests.</p>
+                    <div class="service-features">
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> 45 one-hour driving lessons</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> All environments including night driving</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> 3 full mock road tests</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Adverse weather driving session</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Completion certificate & digital badge</div>
+                    </div>
+                    <div class="service-price"><sup style="font-size:0.9rem;vertical-align:top;margin-top:4px;">$</sup>549 <small>/ package</small></div>
+                    <a href="login.html" class="btn btn-secondary btn-full" id="complete-book-btn2">Book Complete Package</a>
+                </div>
+            </div>
+
+            <div class="service-card animate-on-scroll delay-3">
+                <img src="assets/license_process.png" alt="Driver's license refresher course" class="service-img" loading="lazy" style="object-fit:cover;aspect-ratio:16/9;">
+                <div class="service-body">
+                    <div class="service-tag"><i class="fas fa-bolt"></i> Refresher</div>
+                    <h3 class="service-title">Refresher Course — 5 Hours</h3>
+                    <p class="service-desc">Already licensed but haven't driven in a while? Our refresher course gets you back up to speed quickly and safely.</p>
+                    <div class="service-features">
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> 5 targeted lesson sessions</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Confidence-rebuilding exercises</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Parking and maneuvering refresh</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Personalized feedback report</div>
+                        <div class="service-feature"><i class="fas fa-check-circle"></i> Flexible scheduling, no package lock-in</div>
+                    </div>
+                    <div class="service-price"><sup style="font-size:0.9rem;vertical-align:top;margin-top:4px;">$</sup>99 <small>/ package</small></div>
+                    <a href="login.html" class="btn btn-ghost btn-full" id="refresher-book-btn">Book Refresher Course</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Add-on Services -->
+<section class="section bg-alt" aria-labelledby="addons-heading">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge animate-on-scroll"><i class="fas fa-plus-circle"></i> Add-Ons</div>
+            <h2 id="addons-heading" class="animate-on-scroll delay-1">Boost Your Training with<br><span style="color:var(--primary)">Add-On Services</span></h2>
+            <p class="animate-on-scroll delay-2">Customize your learning experience with optional add-ons available on any package.</p>
+        </div>
+
+        <div class="addon-grid">
+            <div class="addon-card animate-on-scroll">
+                <div class="addon-icon"><i class="fas fa-moon"></i></div>
+                <div>
+                    <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:4px;">Night Driving Session</h4>
+                    <p style="font-size:0.83rem;color:var(--text-muted);line-height:1.5;margin-bottom:10px;">A dedicated 2-hour night driving lesson covering low-visibility conditions.</p>
+                    <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--primary);font-size:0.95rem;">+$45 / session</span>
+                </div>
+            </div>
+            <div class="addon-card animate-on-scroll delay-1">
+                <div class="addon-icon"><i class="fas fa-clipboard-check"></i></div>
+                <div>
+                    <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:4px;">Extra Mock Road Test</h4>
+                    <p style="font-size:0.83rem;color:var(--text-muted);line-height:1.5;margin-bottom:10px;">Full simulation of the official road test with detailed feedback report.</p>
+                    <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--primary);font-size:0.95rem;">+$60 / test</span>
+                </div>
+            </div>
+            <div class="addon-card animate-on-scroll delay-2">
+                <div class="addon-icon"><i class="fas fa-cloud-rain"></i></div>
+                <div>
+                    <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:4px;">Adverse Weather Training</h4>
+                    <p style="font-size:0.83rem;color:var(--text-muted);line-height:1.5;margin-bottom:10px;">Learn to drive safely in rain, fog, and other challenging weather conditions.</p>
+                    <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--primary);font-size:0.95rem;">+$55 / session</span>
+                </div>
+            </div>
+            <div class="addon-card animate-on-scroll delay-3">
+                <div class="addon-icon"><i class="fas fa-car-on"></i></div>
+                <div>
+                    <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:4px;">Pick-up & Drop-off</h4>
+                    <p style="font-size:0.83rem;color:var(--text-muted);line-height:1.5;margin-bottom:10px;">Instructor picks you up and drops you home after every lesson.</p>
+                    <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--primary);font-size:0.95rem;">+$20 / lesson</span>
+                </div>
+            </div>
+            <div class="addon-card animate-on-scroll delay-4">
+                <div class="addon-icon"><i class="fas fa-book-open"></i></div>
+                <div>
+                    <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:4px;">Theory Study Kit</h4>
+                    <p style="font-size:0.83rem;color:var(--text-muted);line-height:1.5;margin-bottom:10px;">Digital study materials, practice tests, and road sign flash cards.</p>
+                    <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--primary);font-size:0.95rem;">+$25 / kit</span>
+                </div>
+            </div>
+            <div class="addon-card animate-on-scroll delay-5">
+                <div class="addon-icon"><i class="fas fa-certificate"></i></div>
+                <div>
+                    <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:4px;">Printed Certificate</h4>
+                    <p style="font-size:0.83rem;color:var(--text-muted);line-height:1.5;margin-bottom:10px;">A framed printed completion certificate mailed to your address.</p>
+                    <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--primary);font-size:0.95rem;">+$15 / certificate</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" aria-labelledby="services-faq-heading">
+    <div class="container container-sm">
+        <div class="section-header">
+            <div class="section-badge animate-on-scroll"><i class="fas fa-question-circle"></i> FAQ</div>
+            <h2 id="services-faq-heading" class="animate-on-scroll delay-1">Frequently Asked Questions</h2>
+        </div>
+        <div class="animate-on-scroll delay-1">
+            <div class="faq-item">
+                <div class="faq-question">How do I book a lesson? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Simply create a free account, choose your package, select your preferred instructor and time slot from your student dashboard. It takes under 2 minutes!</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can I switch instructors? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Absolutely. You can choose a different instructor for each lesson, or request a consistent instructor through your dashboard settings.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What if I need to cancel a lesson? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">You can cancel or reschedule lessons up to 24 hours before the scheduled time through your dashboard at no charge. Late cancellations may incur a small fee.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Are your vehicles automatic or manual? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">We primarily teach in automatic transmission vehicles. Please contact us if you specifically require manual transmission instruction as availability varies.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you provide pick-up and drop-off? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes! Pick-up and drop-off is available as an add-on service for $20 per lesson. You can add this when booking through your dashboard.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+        <div class="section-header text-center">
+            <div style="font-size:0.75rem;color:var(--primary);font-weight:700;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:6px;">Success Stories</div>
+            <h2 id="testimonials-heading" class="animate-on-scroll delay-1">What Our Students<br><span style="color:var(--primary)">Are Saying</span></h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"I was so nervous before my first lesson, but Marcus made me feel completely at ease. Passed my road test on the first try! The online booking made everything so convenient."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_1.png" alt="Jamie Lewis"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Jamie Lewis</h4>
+                        <p>Licensed Driver · 3 months ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll delay-1">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Sarah was incredibly patient with me. I had tried other schools before but DriveReady's structured approach made all the difference. The dashboard to track my progress was a great touch!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_2.png" alt="Aisha Patel"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Aisha Patel</h4>
+                        <p>Licensed Driver · 1 month ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll delay-2">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The Complete Package was worth every penny. Robert took me through every scenario I needed. Booked everything online, got reminders, and tracked my hours — super professional!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_3.png" alt="Tom Kowalski"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Tom Kowalski</h4>
+                        <p>Licensed Driver · 2 weeks ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" aria-label="Services page CTA">
+    <div class="container">
+        <h2 class="animate-on-scroll" style="color:#fff;">Find the Perfect Package<br><span style="color:#4D8FFF;">for Your Journey</span></h2>
+        <p class="animate-on-scroll delay-1">Create your account in 60 seconds and start booking your lessons right away.</p>
+        <div class="cta-actions animate-on-scroll delay-2">
+            <a href="signup.html" class="btn btn-primary btn-xl btn-shine" id="services-cta-btn">
+                <i class="fas fa-calendar-plus"></i> Book Your First Lesson
+            </a>
+            <a href="pricing.html" class="btn btn-xl" style="background:transparent;border:2px solid rgba(255,255,255,0.3);color:#fff;">
+                <i class="fas fa-tag"></i> Compare Pricing
+            </a>
+        </div>
+    </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="components.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

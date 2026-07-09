@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="root-html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DriveReady — Your complete guide to getting a driver's license. Step-by-step process from learner's permit to full license, requirements, and timeline.">
+    <title>License Process Guide | DriveReady Driving School</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none'%3E%3Ccircle cx='50' cy='50' r='46' stroke='%231A6BFF' stroke-width='5'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%231A6BFF'/%3E%3Cline x1='50' y1='40' x2='50' y2='10' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='25' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='75' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .process-step-block {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 32px;
+            align-items: flex-start;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border);
+            position: relative;
+        }
+        .process-step-block:last-child { border-bottom: none; }
+        .step-number-big {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: #fff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: var(--shadow-primary);
+        }
+        .step-content h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+        .step-content p {
+            color: var(--text-muted);
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+        .step-requirements {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+        .step-req-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.84rem;
+            color: var(--text-body);
+        }
+        .step-req-item i { color: var(--primary); font-size: 0.75rem; flex-shrink: 0; }
+        .step-timeline-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 14px;
+            background: var(--primary-subtle);
+            border: 1px solid rgba(26,107,255,0.2);
+            border-radius: var(--radius-full);
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--primary);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .requirements-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .req-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 24px; transition: var(--transition); }
+        .req-card:hover { border-color: var(--primary); box-shadow: var(--shadow-md); }
+        .quick-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .quick-fact-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 24px; text-align: center; transition: var(--transition); }
+        .quick-fact-card:hover { border-color: var(--primary); }
+        .quick-fact-icon { font-size: 1.8rem; margin-bottom: 10px; }
+        .quick-fact-label { font-size: 0.75rem; color: var(--text-muted); margin-bottom: 4px; }
+        .quick-fact-value { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; color: var(--text-dark); font-size: 1.1rem; }
+        @media (max-width: 1024px) { .requirements-grid { grid-template-columns: repeat(2, 1fr); } .quick-facts { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 768px) {
+            .process-step-block { grid-template-columns: 1fr; gap: 16px; }
+            .step-number-big { width: 56px; height: 56px; font-size: 1.3rem; }
+            .step-requirements { grid-template-columns: 1fr; }
+            .requirements-grid { grid-template-columns: 1fr; }
+            .quick-facts { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+<div id="navbar-placeholder"></div>
+
+<!-- Page Hero -->
+<section class="page-hero pt-nav" aria-label="License process hero">
+    <div class="container page-hero-content">
+        <div class="section-badge animate-on-scroll" style="margin-bottom:16px;justify-content:center;"><i class="fas fa-id-badge"></i> License Process</div>
+        <h1 class="animate-on-scroll delay-1">Your Complete Guide to<br><span style="color:#4D8FFF;">Getting a Driver's License</span></h1>
+        <p class="animate-on-scroll delay-2">A clear, step-by-step roadmap from learner's permit to full license — with DriveReady guiding you every step of the way.</p>
+        <div class="page-hero-breadcrumb animate-on-scroll delay-3">
+            <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> <span>License Process</span>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Facts -->
+<section class="section-sm bg-alt" aria-label="License quick facts">
+    <div class="container">
+        <div class="quick-facts">
+            <div class="quick-fact-card animate-on-scroll">
+                <div class="quick-fact-icon">🪪</div>
+                <div class="quick-fact-label">Minimum Age</div>
+                <div class="quick-fact-value">16 Years</div>
+            </div>
+            <div class="quick-fact-card animate-on-scroll delay-1">
+                <div class="quick-fact-icon">⏱️</div>
+                <div class="quick-fact-label">Required Hours</div>
+                <div class="quick-fact-value">45–60 Hours</div>
+            </div>
+            <div class="quick-fact-card animate-on-scroll delay-2">
+                <div class="quick-fact-icon">📝</div>
+                <div class="quick-fact-label">Written Test</div>
+                <div class="quick-fact-value">50 Questions</div>
+            </div>
+            <div class="quick-fact-card animate-on-scroll delay-3">
+                <div class="quick-fact-icon">🚗</div>
+                <div class="quick-fact-label">Road Test Duration</div>
+                <div class="quick-fact-value">20–30 Min</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Step by Step Process -->
+<section class="section" aria-labelledby="process-heading">
+    <div class="container container-sm">
+        <div class="section-header">
+            <div class="section-badge animate-on-scroll"><i class="fas fa-route"></i> The Journey</div>
+            <h2 id="process-heading" class="animate-on-scroll delay-1">5 Steps to Your<br><span style="color:var(--primary)">Driver's License</span></h2>
+            <p class="animate-on-scroll delay-2">Follow this proven roadmap and you'll be holding your license before you know it.</p>
+        </div>
+
+        <div class="animate-on-scroll">
+            <!-- Step 1 -->
+            <div class="process-step-block">
+                <div class="step-number-big">1</div>
+                <div class="step-content">
+                    <div class="step-timeline-pill" style="margin-bottom:10px;"><i class="fas fa-clock"></i> Week 1</div>
+                    <h3>Apply for Your Learner's Permit</h3>
+                    <p>The first step is obtaining your learner's permit from the Department of Motor Vehicles (DMV). You'll need to pass a written knowledge test covering traffic laws, road signs, and safe driving practices.</p>
+                    <div class="step-requirements">
+                        <div class="step-req-item"><i class="fas fa-check"></i> Valid proof of identity (birth certificate or passport)</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Proof of residency (utility bill or bank statement)</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Social Security number</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Application fee (~$35)</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Vision test on-site</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Pass 80% on written knowledge test</div>
+                    </div>
+                    <a href="services.html" class="btn btn-sm btn-secondary">Start Studying →</a>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="process-step-block">
+                <div class="step-number-big">2</div>
+                <div class="step-content">
+                    <div class="step-timeline-pill" style="margin-bottom:10px;"><i class="fas fa-clock"></i> Weeks 2–4</div>
+                    <h3>Complete Theory Training</h3>
+                    <p>Before getting behind the wheel, understanding traffic laws and road safety theory is essential. DriveReady provides structured theory materials, practice quizzes, and study guides to help you master the fundamentals.</p>
+                    <div class="step-requirements">
+                        <div class="step-req-item"><i class="fas fa-check"></i> Study all traffic signs and road markings</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Learn right-of-way rules and speed limits</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Understand DUI laws and penalties</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Practice with our online quiz bank</div>
+                    </div>
+                    <span class="badge badge-info"><i class="fas fa-lightbulb"></i> DriveReady provides digital study kits — available as an add-on</span>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="process-step-block">
+                <div class="step-number-big">3</div>
+                <div class="step-content">
+                    <div class="step-timeline-pill" style="margin-bottom:10px;"><i class="fas fa-clock"></i> Months 1–3</div>
+                    <h3>Complete Your Practical Driving Lessons</h3>
+                    <p>This is where DriveReady truly shines. Our certified instructors guide you through real-world driving scenarios in our dual-control vehicles, building your skills progressively and safely.</p>
+                    <div class="step-requirements">
+                        <div class="step-req-item"><i class="fas fa-check"></i> Minimum 45 required driving hours</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> City driving, parking, and highway sessions</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> At least 10 hours of supervised night driving</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Logbook signed by certified instructor</div>
+                    </div>
+                    <a href="login.html" class="btn btn-sm btn-primary btn-shine" style="margin-top:8px;">Book Your First Lesson →</a>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="process-step-block">
+                <div class="step-number-big">4</div>
+                <div class="step-content">
+                    <div class="step-timeline-pill" style="margin-bottom:10px;"><i class="fas fa-clock"></i> End of Month 3</div>
+                    <h3>Take the Official Road Test</h3>
+                    <p>Once you've completed your required hours and feel confident, you'll schedule your official road test at the DMV. Our mock road tests are designed to fully prepare you for every aspect of this exam.</p>
+                    <div class="step-requirements">
+                        <div class="step-req-item"><i class="fas fa-check"></i> Schedule test at least 2 weeks in advance</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Bring learner's permit and completed logbook</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Proof of insurance for the vehicle used</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Test fee (~$50)</div>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:10px;margin-top:12px;" class="badge badge-success"><i class="fas fa-circle-check"></i> DriveReady's mock tests have a 96% first-attempt success correlation with official tests</div>
+                </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="process-step-block">
+                <div class="step-number-big" style="background:linear-gradient(135deg,var(--success),#16A34A);">5</div>
+                <div class="step-content">
+                    <div class="step-timeline-pill" style="margin-bottom:10px;background:var(--success-bg);border-color:rgba(34,197,94,0.2);color:var(--success);"><i class="fas fa-trophy"></i> Goal!</div>
+                    <h3>Receive Your Full Driver's License 🎉</h3>
+                    <p>Congratulations! After passing your road test, you'll receive your full driver's license. Download your DriveReady completion certificate from your student dashboard and celebrate this major milestone!</p>
+                    <div class="step-requirements">
+                        <div class="step-req-item"><i class="fas fa-check"></i> Collect your license from the DMV office</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Download your DriveReady completion certificate</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Add our digital badge to your profile</div>
+                        <div class="step-req-item"><i class="fas fa-check"></i> Consider our Advanced Driving course next</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Requirements -->
+<section class="section bg-alt" aria-labelledby="requirements-heading">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge animate-on-scroll"><i class="fas fa-list-check"></i> Requirements</div>
+            <h2 id="requirements-heading" class="animate-on-scroll delay-1">What You'll Need<br><span style="color:var(--primary)">to Get Licensed</span></h2>
+        </div>
+        <div class="requirements-grid">
+            <div class="req-card animate-on-scroll">
+                <div style="font-size:1.5rem;margin-bottom:12px;">📋</div>
+                <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:8px;">Documents Required</h4>
+                <ul style="display:flex;flex-direction:column;gap:7px;">
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Birth certificate or passport</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Proof of residency</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Social Security card</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Completed logbook (signed)</li>
+                </ul>
+            </div>
+            <div class="req-card animate-on-scroll delay-1">
+                <div style="font-size:1.5rem;margin-bottom:12px;">⏱️</div>
+                <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:8px;">Required Practice Hours</h4>
+                <ul style="display:flex;flex-direction:column;gap:7px;">
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Minimum 45 total hours</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> At least 10 night hours</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Logged and instructor-certified</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Includes all session types</li>
+                </ul>
+            </div>
+            <div class="req-card animate-on-scroll delay-2">
+                <div style="font-size:1.5rem;margin-bottom:12px;">💰</div>
+                <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:8px;">Typical Costs</h4>
+                <ul style="display:flex;flex-direction:column;gap:7px;">
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Learner's permit fee: ~$35</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Driving lessons: from $189</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Road test fee: ~$50</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> License fee: ~$30–60</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+        <div class="section-header text-center">
+            <div style="font-size:0.75rem;color:var(--primary);font-weight:700;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:6px;">Success Stories</div>
+            <h2 id="testimonials-heading" class="animate-on-scroll delay-1">What Our Students<br><span style="color:var(--primary)">Are Saying</span></h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"I was so nervous before my first lesson, but Marcus made me feel completely at ease. Passed my road test on the first try! The online booking made everything so convenient."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_1.png" alt="Jamie Lewis"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Jamie Lewis</h4>
+                        <p>Licensed Driver · 3 months ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll delay-1">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Sarah was incredibly patient with me. I had tried other schools before but DriveReady's structured approach made all the difference. The dashboard to track my progress was a great touch!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_2.png" alt="Aisha Patel"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Aisha Patel</h4>
+                        <p>Licensed Driver · 1 month ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll delay-2">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The Complete Package was worth every penny. Robert took me through every scenario I needed. Booked everything online, got reminders, and tracked my hours — super professional!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_3.png" alt="Tom Kowalski"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Tom Kowalski</h4>
+                        <p>Licensed Driver · 2 weeks ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" aria-label="License process CTA">
+    <div class="container">
+        <img src="assets/license_process.png" alt="Driver's license and car keys" style="width:200px;height:auto;border-radius:var(--radius-xl);margin:0 auto 32px;box-shadow:var(--shadow-xl);" class="animate-on-scroll" loading="lazy">
+        <h2 class="animate-on-scroll" style="color:#fff;">Ready to Start<br><span style="color:#4D8FFF;">Your License Journey?</span></h2>
+        <p class="animate-on-scroll delay-1">Book your first lesson today and let DriveReady guide you through every single step.</p>
+        <div class="cta-actions animate-on-scroll delay-2">
+            <a href="signup.html" class="btn btn-primary btn-xl btn-shine" id="license-cta-btn">
+                <i class="fas fa-rocket"></i> Start Your Journey
+            </a>
+            <a href="pricing.html" class="btn btn-xl" style="background:transparent;border:2px solid rgba(255,255,255,0.3);color:#fff;">
+                <i class="fas fa-tag"></i> View Packages
+            </a>
+        </div>
+    </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="components.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="root-html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact DriveReady Driving School — Get in touch with our team for lesson inquiries, booking support, or to visit our driving school location.">
+    <title>Contact Us | DriveReady Driving School</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none'%3E%3Ccircle cx='50' cy='50' r='46' stroke='%231A6BFF' stroke-width='5'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%231A6BFF'/%3E%3Cline x1='50' y1='40' x2='50' y2='10' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='25' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='75' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-layout { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; align-items: start; }
+        .contact-info-card { background: var(--secondary); border-radius: var(--radius-2xl); padding: 40px; color: #fff; }
+        .dark .contact-info-card { background: var(--secondary-dark); }
+        .contact-info-item { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 28px; }
+        .contact-info-icon { width: 44px; height: 44px; border-radius: var(--radius-md); background: rgba(26,107,255,0.2); color: #4D8FFF; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+        .contact-info-text h4 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.85rem; font-weight: 700; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
+        .contact-info-text p, .contact-info-text a { font-size: 0.92rem; color: rgba(255,255,255,0.85); line-height: 1.5; text-decoration: none; }
+        .contact-info-text a:hover { color: #4D8FFF; }
+        .contact-hours { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 24px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); }
+        .hours-item { font-size: 0.8rem; }
+        .hours-day { color: rgba(255,255,255,0.45); margin-bottom: 2px; }
+        .hours-time { color: rgba(255,255,255,0.85); font-weight: 600; }
+        .contact-form-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-2xl); padding: 40px; box-shadow: var(--shadow-md); }
+        .map-placeholder { width: 100%; height: 280px; background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px; color: var(--text-muted); margin-top: 48px; overflow: hidden; position: relative; }
+        .map-placeholder img { width: 100%; height: 100%; object-fit: cover; opacity: 0.5; position: absolute; inset: 0; }
+        .map-placeholder-content { position: relative; z-index: 1; text-align: center; }
+        @media (max-width: 1024px) { .contact-layout { grid-template-columns: 1fr; gap: 40px; } }
+        @media (max-width: 768px) { .contact-info-card, .contact-form-card { padding: 28px 22px; } .contact-hours { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+<div id="navbar-placeholder"></div>
+
+<!-- Page Hero -->
+<section class="page-hero pt-nav" aria-label="Contact page hero">
+    <div class="container page-hero-content">
+        <div class="section-badge animate-on-scroll" style="margin-bottom:16px;justify-content:center;"><i class="fas fa-envelope"></i> Get in Touch</div>
+        <h1 class="animate-on-scroll delay-1">We're Here to<br><span style="color:#4D8FFF;">Help You Drive</span></h1>
+        <p class="animate-on-scroll delay-2">Questions about packages, booking, or the license process? Our friendly team is ready to assist you.</p>
+        <div class="page-hero-breadcrumb animate-on-scroll delay-3">
+            <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> <span>Contact</span>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section" aria-labelledby="contact-heading">
+    <div class="container">
+        <div class="contact-layout">
+            <!-- Info -->
+            <div class="animate-on-scroll slide-left">
+                <div class="contact-info-card">
+                    <h2 id="contact-heading" style="color:#fff;font-size:1.5rem;margin-bottom:8px;">DriveReady<br><span style="color:#4D8FFF;">Driving School</span></h2>
+                    <p style="color:rgba(255,255,255,0.5);font-size:0.85rem;margin-bottom:32px;">Reach us anytime — we typically respond within 2 hours during business hours.</p>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Address</h4>
+                            <p>142 Motorway Lane<br>Westfield District, CA 90210</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Phone</h4>
+                            <a href="tel:+15552478900">+1 (555) 247-8900</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Email</h4>
+                            <a href="mailto:hello@driveready.com">hello@driveready.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item" style="margin-bottom:0;">
+                        <div class="contact-info-icon"><i class="fas fa-comment-dots"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Live Chat</h4>
+                            <p>Available Mon–Sat, 9AM–6PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-hours">
+                        <div class="hours-item"><div class="hours-day">Monday–Friday</div><div class="hours-time">8:00 AM – 7:00 PM</div></div>
+                        <div class="hours-item"><div class="hours-day">Saturday</div><div class="hours-time">8:00 AM – 5:00 PM</div></div>
+                        <div class="hours-item"><div class="hours-day">Sunday</div><div class="hours-time">Closed</div></div>
+                        <div class="hours-item"><div class="hours-day">Lessons</div><div class="hours-time">7 Days a Week</div></div>
+                    </div>
+                </div>
+
+                <!-- Map placeholder -->
+                <div class="map-placeholder animate-on-scroll" style="margin-top:24px;">
+                    <img src="assets/contact_bg.png" alt="DriveReady driving school location" loading="lazy">
+                    <div class="map-placeholder-content">
+                        <i class="fas fa-map-pin" style="font-size:2rem;color:var(--primary);margin-bottom:8px;"></i>
+                        <p style="font-weight:600;color:var(--text-dark);">142 Motorway Lane, Westfield</p>
+                        <a href="#" class="btn btn-sm btn-primary btn-shine" style="margin-top:10px;" id="get-directions-btn">
+                            <i class="fas fa-diamond-turn-right"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="animate-on-scroll slide-right">
+                <div class="contact-form-card">
+                    <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--text-dark);margin-bottom:6px;">Send Us a Message</h3>
+                    <p style="font-size:0.875rem;color:var(--text-muted);margin-bottom:28px;">Fill in the form below and we'll get back to you within 2 business hours.</p>
+
+                    <form id="contact-form" onsubmit="submitContactForm(event)">
+                        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+                            <div class="form-group">
+                                <label class="form-label" for="contact-first-name">First Name</label>
+                                <input type="text" id="contact-first-name" class="form-input" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="contact-last-name">Last Name</label>
+                                <input type="text" id="contact-last-name" class="form-input" placeholder="Smith" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" class="form-input" placeholder="+1 (555) 000-0000">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contact-topic">Topic</label>
+                            <select id="contact-topic" class="form-input" required>
+                                <option value="" disabled selected>Select a topic...</option>
+                                <option>Lesson Booking Inquiry</option>
+                                <option>Package Information</option>
+                                <option>Instructor Availability</option>
+                                <option>Pricing & Discounts</option>
+                                <option>License Process Help</option>
+                                <option>Technical Support</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contact-message">Message</label>
+                            <textarea id="contact-message" class="form-input" placeholder="Tell us how we can help you..." required rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full btn-shine" id="contact-submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+
+                    <div id="contact-success" style="display:none;text-align:center;padding:32px 0;">
+                        <div style="font-size:2.5rem;margin-bottom:12px;">✅</div>
+                        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--text-dark);margin-bottom:8px;">Message Sent!</h3>
+                        <p style="color:var(--text-muted);font-size:0.9rem;">Thank you for reaching out. We'll get back to you within 2 business hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick contact cards -->
+<section class="section-sm bg-alt" aria-label="Quick contact methods">
+    <div class="container">
+        <div class="grid-3 animate-on-scroll">
+            <div class="card" style="text-align:center;">
+                <div style="font-size:2rem;margin-bottom:10px;">📞</div>
+                <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:6px;">Call Us Directly</h4>
+                <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:14px;">Speak to our team directly for immediate support.</p>
+                <a href="tel:+15552478900" class="btn btn-secondary btn-sm" id="call-us-btn">+1 (555) 247-8900</a>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div style="font-size:2rem;margin-bottom:10px;">💬</div>
+                <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:6px;">WhatsApp Chat</h4>
+                <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:14px;">Message us on WhatsApp for quick answers.</p>
+                <a href="#" class="btn btn-secondary btn-sm" id="whatsapp-btn"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div style="font-size:2rem;margin-bottom:10px;">📅</div>
+                <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:6px;">Book Directly</h4>
+                <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:14px;">Skip the wait — log in and book your lesson now.</p>
+                <a href="login.html" class="btn btn-primary btn-sm btn-shine" id="contact-book-btn">Book a Lesson</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+        <div class="section-header text-center">
+            <div style="font-size:0.75rem;color:var(--primary);font-weight:700;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:6px;">Success Stories</div>
+            <h2 id="testimonials-heading" class="animate-on-scroll delay-1">What Our Students<br><span style="color:var(--primary)">Are Saying</span></h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"I was so nervous before my first lesson, but Marcus made me feel completely at ease. Passed my road test on the first try! The online booking made everything so convenient."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_1.png" alt="Jamie Lewis"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Jamie Lewis</h4>
+                        <p>Licensed Driver · 3 months ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll delay-1">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Sarah was incredibly patient with me. I had tried other schools before but DriveReady's structured approach made all the difference. The dashboard to track my progress was a great touch!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_2.png" alt="Aisha Patel"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Aisha Patel</h4>
+                        <p>Licensed Driver · 1 month ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll delay-2">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The Complete Package was worth every penny. Robert took me through every scenario I needed. Booked everything online, got reminders, and tracked my hours — super professional!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_3.png" alt="Tom Kowalski"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Tom Kowalski</h4>
+                        <p>Licensed Driver · 2 weeks ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="components.js"></script>
+<script src="script.js"></script>
+<script>
+function submitContactForm(e) {
+    e.preventDefault();
+    const form = document.getElementById('contact-form');
+    const success = document.getElementById('contact-success');
+    const btn = document.getElementById('contact-submit-btn');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    setTimeout(() => {
+        form.style.display = 'none';
+        success.style.display = 'block';
+    }, 1200);
+}
+</script>
+</body>
+</html>

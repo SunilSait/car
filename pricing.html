@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="root-html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DriveReady Pricing — Transparent, affordable driving lesson packages. Choose the plan that fits your budget and schedule. No hidden fees.">
+    <title>Pricing Plans | DriveReady Driving School</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none'%3E%3Ccircle cx='50' cy='50' r='46' stroke='%231A6BFF' stroke-width='5'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%231A6BFF'/%3E%3Cline x1='50' y1='40' x2='50' y2='10' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='25' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='75' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pricing-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; align-items: start; }
+        .compare-table-wrap { overflow-x: auto; }
+        .compare-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+        .compare-table th { padding: 14px 20px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.82rem; font-weight: 700; color: var(--text-dark); background: var(--surface-alt); border: 1px solid var(--border); text-align: center; }
+        .compare-table th:first-child { text-align: left; }
+        .compare-table td { padding: 13px 20px; font-size: 0.875rem; color: var(--text-body); border: 1px solid var(--border); text-align: center; }
+        .compare-table td:first-child { text-align: left; color: var(--text-dark); font-weight: 500; }
+        .compare-table tbody tr:hover { background: var(--surface-alt); }
+        .compare-table td.highlight { background: rgba(26,107,255,0.04); }
+        .compare-table th.highlight { background: var(--primary); color: #fff; }
+        @media (max-width: 1024px) { .pricing-grid-3 { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }
+        @media (max-width: 768px) { .pricing-grid-3 { max-width: 100%; } }
+    </style>
+</head>
+<body>
+<div id="navbar-placeholder"></div>
+
+<!-- Page Hero -->
+<section class="page-hero pt-nav" aria-label="Pricing hero">
+    <div class="container page-hero-content">
+        <div class="section-badge animate-on-scroll" style="margin-bottom:16px;justify-content:center;"><i class="fas fa-tag"></i> Pricing Plans</div>
+        <h1 class="animate-on-scroll delay-1">Transparent Pricing,<br><span style="color:#4D8FFF;">Zero Surprises</span></h1>
+        <p class="animate-on-scroll delay-2">Choose the plan that fits your budget and learning goals. All packages include online booking, progress tracking, and student dashboard access.</p>
+        <div class="page-hero-breadcrumb animate-on-scroll delay-3">
+            <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> <span>Pricing</span>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Cards -->
+<section class="section" aria-labelledby="pricing-heading">
+    <div class="container">
+        <div class="section-header" style="margin-bottom:48px;">
+            <div class="section-badge animate-on-scroll"><i class="fas fa-layer-group"></i> Packages</div>
+            <h2 id="pricing-heading" class="animate-on-scroll delay-1">Select Your Package</h2>
+            <p class="animate-on-scroll delay-2">All prices are one-time, all-inclusive. No monthly fees. No hidden costs.</p>
+        </div>
+
+        <div class="pricing-grid-3 animate-on-scroll">
+            <!-- Starter -->
+            <div class="pricing-card">
+                <div class="pricing-plan">Starter</div>
+                <div class="pricing-price"><sup>$</sup>189</div>
+                <div class="pricing-period">10-hour package · One time</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> 10 one-hour driving lessons</li>
+                    <li><i class="fas fa-check"></i> Parking lot & residential streets</li>
+                    <li><i class="fas fa-check"></i> Basic vehicle controls</li>
+                    <li><i class="fas fa-check"></i> Student dashboard access</li>
+                    <li><i class="fas fa-check"></i> Progress tracking</li>
+                    <li class="disabled"><i class="fas fa-times" style="color:var(--text-light);"></i> Road test preparation</li>
+                    <li class="disabled"><i class="fas fa-times" style="color:var(--text-light);"></i> Mock road test</li>
+                    <li class="disabled"><i class="fas fa-times" style="color:var(--text-light);"></i> Completion certificate</li>
+                </ul>
+                <a href="login.html" class="btn btn-secondary btn-full" id="pricing-starter-btn">Get Started</a>
+            </div>
+
+            <!-- Standard (Popular) -->
+            <div class="pricing-card popular">
+                <div class="pricing-badge">⭐ Most Popular</div>
+                <div class="pricing-plan">Standard</div>
+                <div class="pricing-price"><sup>$</sup>389</div>
+                <div class="pricing-period">25-hour package · One time</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> 25 one-hour driving lessons</li>
+                    <li><i class="fas fa-check"></i> City & highway driving</li>
+                    <li><i class="fas fa-check"></i> Roundabouts & intersections</li>
+                    <li><i class="fas fa-check"></i> Student dashboard access</li>
+                    <li><i class="fas fa-check"></i> Progress tracking</li>
+                    <li><i class="fas fa-check"></i> Road test preparation</li>
+                    <li><i class="fas fa-check"></i> 1 mock road test included</li>
+                    <li class="disabled"><i class="fas fa-times" style="color:var(--text-light);"></i> Completion certificate</li>
+                </ul>
+                <a href="login.html" class="btn btn-primary btn-full btn-shine" id="pricing-standard-btn">Get Started</a>
+            </div>
+
+            <!-- Complete -->
+            <div class="pricing-card">
+                <div class="pricing-plan">Complete</div>
+                <div class="pricing-price"><sup>$</sup>549</div>
+                <div class="pricing-period">45-hour package · One time</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> 45 one-hour driving lessons</li>
+                    <li><i class="fas fa-check"></i> All environments covered</li>
+                    <li><i class="fas fa-check"></i> Night driving sessions</li>
+                    <li><i class="fas fa-check"></i> Student dashboard access</li>
+                    <li><i class="fas fa-check"></i> Progress tracking</li>
+                    <li><i class="fas fa-check"></i> Full road test preparation</li>
+                    <li><i class="fas fa-check"></i> 3 mock road tests included</li>
+                    <li><i class="fas fa-check"></i> Completion certificate + badge</li>
+                </ul>
+                <a href="login.html" class="btn btn-secondary btn-full" id="pricing-complete-btn">Get Started</a>
+            </div>
+        </div>
+
+        <!-- Individual lesson option -->
+        <div style="max-width:480px;margin:40px auto 0;padding:28px;background:var(--bg-alt);border:1px solid var(--border);border-radius:var(--radius-xl);text-align:center;" class="animate-on-scroll">
+            <div style="font-size:1.4rem;margin-bottom:8px;">🕐</div>
+            <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:6px;">Individual Lesson</h4>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:14px;">Book single lessons without a package commitment.</p>
+            <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text-dark);margin-bottom:16px;"><sup style="font-size:0.9rem;vertical-align:top;margin-top:6px;">$</sup>29 <span style="font-size:0.85rem;font-weight:400;color:var(--text-muted);">/ hour</span></div>
+            <a href="login.html" class="btn btn-ghost btn-full" id="pricing-individual-btn">Book Individual Lesson</a>
+        </div>
+    </div>
+</section>
+
+<!-- Comparison Table -->
+<section class="section bg-alt" aria-labelledby="compare-heading">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge animate-on-scroll"><i class="fas fa-table-columns"></i> Compare</div>
+            <h2 id="compare-heading" class="animate-on-scroll delay-1">Full Feature Comparison</h2>
+            <p class="animate-on-scroll delay-2">See exactly what's included in each package.</p>
+        </div>
+
+        <div class="compare-table-wrap animate-on-scroll">
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Starter<br><span style="font-weight:400;font-size:0.75rem;">$189</span></th>
+                        <th class="highlight">Standard<br><span style="font-weight:400;font-size:0.75rem;">$389</span></th>
+                        <th>Complete<br><span style="font-weight:400;font-size:0.75rem;">$549</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Driving Hours</td>
+                        <td>10 hours</td>
+                        <td class="highlight">25 hours</td>
+                        <td>45 hours</td>
+                    </tr>
+                    <tr>
+                        <td>Parking Lot & Basic Maneuvers</td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td class="highlight"><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                    <tr>
+                        <td>City & Residential Driving</td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td class="highlight"><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Highway & Freeway Driving</td>
+                        <td>—</td>
+                        <td class="highlight"><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Night Driving Sessions</td>
+                        <td>—</td>
+                        <td class="highlight">—</td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Road Test Preparation</td>
+                        <td>—</td>
+                        <td class="highlight"><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Mock Road Tests</td>
+                        <td>—</td>
+                        <td class="highlight">1 included</td>
+                        <td>3 included</td>
+                    </tr>
+                    <tr>
+                        <td>Student Dashboard</td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td class="highlight"><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Progress Tracking</td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td class="highlight"><i class="fas fa-check" style="color:var(--success);"></i></td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Completion Certificate</td>
+                        <td>—</td>
+                        <td class="highlight">—</td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Digital Achievement Badge</td>
+                        <td>—</td>
+                        <td class="highlight">—</td>
+                        <td><i class="fas fa-check" style="color:var(--success);"></i></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing FAQ -->
+<section class="section" aria-labelledby="pricing-faq-heading">
+    <div class="container container-sm">
+        <div class="section-header">
+            <div class="section-badge animate-on-scroll"><i class="fas fa-question-circle"></i> FAQ</div>
+            <h2 id="pricing-faq-heading" class="animate-on-scroll delay-1">Pricing Questions Answered</h2>
+        </div>
+        <div class="animate-on-scroll">
+            <div class="faq-item">
+                <div class="faq-question">Are there any hidden fees? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Absolutely not. The price you see is all-inclusive. There are no booking fees, admin fees, or surprise charges. What you see is what you pay.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can I upgrade my package later? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes! You can upgrade to a higher package at any time through your dashboard. The difference in price will be calculated and charged proportionally.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Is there a refund policy? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes. If you cancel within 48 hours of purchase and haven't started any lessons, you'll receive a full refund. Partial refunds are available for unused lessons within a reasonable period.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do packages expire? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Your purchased lessons are valid for 12 months from the date of purchase. We recommend completing the program within 3–4 months for the best learning outcome.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you offer group discounts? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes! For groups of 3 or more students from the same household or organization, we offer a 10% discount. Please contact us directly to arrange this.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+        <div class="section-header text-center">
+            <div style="font-size:0.75rem;color:var(--primary);font-weight:700;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:6px;">Success Stories</div>
+            <h2 id="testimonials-heading" class="animate-on-scroll delay-1">What Our Students<br><span style="color:var(--primary)">Are Saying</span></h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"I was so nervous before my first lesson, but Marcus made me feel completely at ease. Passed my road test on the first try! The online booking made everything so convenient."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_1.png" alt="Jamie Lewis"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Jamie Lewis</h4>
+                        <p>Licensed Driver · 3 months ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll delay-1">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Sarah was incredibly patient with me. I had tried other schools before but DriveReady's structured approach made all the difference. The dashboard to track my progress was a great touch!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_2.png" alt="Aisha Patel"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Aisha Patel</h4>
+                        <p>Licensed Driver · 1 month ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll delay-2">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The Complete Package was worth every penny. Robert took me through every scenario I needed. Booked everything online, got reminders, and tracked my hours — super professional!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar"><img src="assets/student_3.png" alt="Tom Kowalski"></div>
+                    <div class="testimonial-author-info">
+                        <h4>Tom Kowalski</h4>
+                        <p>Licensed Driver · 2 weeks ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" aria-label="Pricing CTA">
+    <div class="container">
+        <img src="assets/banner_pricing.png" alt="Car keys and booking interface" style="width:240px;height:auto;border-radius:var(--radius-xl);margin:0 auto 32px;box-shadow:var(--shadow-xl);" class="animate-on-scroll" loading="lazy">
+        <h2 class="animate-on-scroll" style="color:#fff;">Start Learning Today —<br><span style="color:#4D8FFF;">Choose Your Package</span></h2>
+        <p class="animate-on-scroll delay-1">Book your first lesson in 2 minutes. Pick your package, choose your instructor, select your time slot.</p>
+        <div class="cta-actions animate-on-scroll delay-2">
+            <a href="signup.html" class="btn btn-primary btn-xl btn-shine" id="pricing-cta-btn">
+                <i class="fas fa-rocket"></i> Get Started Free
+            </a>
+        </div>
+    </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="components.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="root-html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DriveReady — Something exciting is coming soon. Sign up to be notified when we launch our new feature.">
+    <title>Coming Soon | DriveReady Driving School</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none'%3E%3Ccircle cx='50' cy='50' r='46' stroke='%231A6BFF' stroke-width='5'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%231A6BFF'/%3E%3Cline x1='50' y1='40' x2='50' y2='10' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='25' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='50' y1='60' x2='75' y2='83' stroke='%231A6BFF' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .countdown-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 480px; margin: 0 auto 40px; }
+        .countdown-item { background: rgba(255,255,255,0.06); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-xl); padding: 20px 12px; text-align: center; }
+        .countdown-num { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 2.2rem; font-weight: 800; color: #4D8FFF; line-height: 1; margin-bottom: 4px; }
+        .countdown-label { font-size: 0.7rem; color: rgba(255,255,255,0.45); text-transform: uppercase; letter-spacing: 0.1em; }
+        .coming-soon-inner { max-width: 620px; }
+        @media (max-width:480px) { .countdown-grid { grid-template-columns: repeat(2,1fr); } .countdown-num { font-size:1.8rem; } }
+    </style>
+</head>
+<body>
+
+<!-- Top-right controls -->
+<div class="auth-top-icons">
+    <button class="icon-btn dark-toggle" id="cs-dark-btn" title="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+    <button class="icon-btn rtl-toggle" id="cs-rtl-btn" title="Toggle RTL/LTR" style="font-size:0.65rem;font-weight:800;">LTR</button>
+</div>
+
+<div class="coming-soon-page" id="coming-soon-page">
+    <!-- Background overlays -->
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg,#030810 0%,#0A1530 100%);"></div>
+    <div style="position:absolute;inset:0;background-image:url('assets/hero_home2.png');background-size:cover;background-position:center;opacity:0.15;"></div>
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(26,107,255,0.15) 0%,transparent 60%);"></div>
+    <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(26,107,255,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(26,107,255,0.06) 1px,transparent 1px);background-size:52px 52px;"></div>
+
+    <div class="coming-soon-content animate-on-scroll">
+        <div class="coming-soon-inner" style="text-align:center;">
+            <!-- Logo -->
+            <a href="index.html" class="auth-logo" style="justify-content:center;margin-bottom:36px;" id="coming-soon-logo">
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none">
+                    <circle cx="50" cy="50" r="46" stroke="#4D8FFF" stroke-width="5" fill="none"/>
+                    <circle cx="50" cy="50" r="10" fill="#4D8FFF"/>
+                    <line x1="50" y1="40" x2="50" y2="10" stroke="#4D8FFF" stroke-width="5" stroke-linecap="round"/>
+                    <line x1="50" y1="60" x2="25" y2="83" stroke="#4D8FFF" stroke-width="5" stroke-linecap="round"/>
+                    <line x1="50" y1="60" x2="75" y2="83" stroke="#4D8FFF" stroke-width="5" stroke-linecap="round"/>
+                    <circle cx="50" cy="50" r="26" stroke="#4D8FFF" stroke-width="3" fill="none" stroke-opacity="0.35"/>
+                </svg>
+                <span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1.2rem;font-weight:800;color:#fff;">Drive<span style="color:#4D8FFF;">Ready</span></span>
+            </a>
+
+            <div style="display:inline-flex;align-items:center;gap:8px;padding:8px 20px;border-radius:9999px;background:rgba(26,107,255,0.15);border:1px solid rgba(26,107,255,0.3);font-size:0.75rem;font-weight:700;color:#4D8FFF;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:24px;">
+                <i class="fas fa-rocket"></i> Something Exciting is Coming
+            </div>
+
+            <h1 style="font-size:clamp(2.2rem,6vw,4rem);font-weight:800;color:#fff;line-height:1.1;letter-spacing:-0.04em;margin-bottom:18px;">
+                We're Building<br><span style="color:#4D8FFF;">Something Amazing</span>
+            </h1>
+
+            <p style="font-size:1rem;color:rgba(255,255,255,0.55);max-width:480px;margin:0 auto 36px;line-height:1.7;">
+                Our new mobile booking experience is coming soon. Sign up below to be the first to know when we launch — and get an exclusive early-access discount.
+            </p>
+
+            <!-- Countdown -->
+            <div class="countdown-grid" id="countdown-grid">
+                <div class="countdown-item"><div class="countdown-num" id="cd-days">14</div><div class="countdown-label">Days</div></div>
+                <div class="countdown-item"><div class="countdown-num" id="cd-hours">08</div><div class="countdown-label">Hours</div></div>
+                <div class="countdown-item"><div class="countdown-num" id="cd-mins">45</div><div class="countdown-label">Minutes</div></div>
+                <div class="countdown-item"><div class="countdown-num" id="cd-secs">22</div><div class="countdown-label">Seconds</div></div>
+            </div>
+
+            <!-- Email capture -->
+            <form id="cs-form" onsubmit="submitCSForm(event);" style="display:flex;gap:10px;max-width:440px;margin:0 auto 32px;">
+                <input type="email" id="cs-email" class="form-input" placeholder="Your email address" required style="flex:1;background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.15);color:#fff;" onfocus="this.style.borderColor='var(--primary)'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'">
+                <button type="submit" class="btn btn-primary btn-shine" id="cs-notify-btn" style="flex-shrink:0;white-space:nowrap;">
+                    <i class="fas fa-bell"></i> Notify Me
+                </button>
+            </form>
+
+            <p id="cs-success" style="display:none;color:#22C55E;font-size:0.88rem;margin-bottom:24px;">
+                ✅ You're on the list! We'll email you when we launch.
+            </p>
+
+            <!-- Social links -->
+            <div style="display:flex;gap:14px;justify-content:center;margin-bottom:32px;">
+                <a href="#" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.5);font-size:1rem;text-decoration:none;transition:var(--transition);" onmouseover="this.style.background='rgba(26,107,255,0.2)';this.style.color='#4D8FFF'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.5)'"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.5);font-size:1rem;text-decoration:none;transition:var(--transition);" onmouseover="this.style.background='rgba(26,107,255,0.2)';this.style.color='#4D8FFF'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.5)'"><i class="fab fa-instagram"></i></a>
+                <a href="#" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.5);font-size:1rem;text-decoration:none;transition:var(--transition);" onmouseover="this.style.background='rgba(26,107,255,0.2)';this.style.color='#4D8FFF'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.5)'"><i class="fab fa-x-twitter"></i></a>
+            </div>
+
+            <a href="index.html" style="color:rgba(255,255,255,0.4);font-size:0.82rem;text-decoration:none;" onmouseover="this.style.color='rgba(255,255,255,0.7)'" onmouseout="this.style.color='rgba(255,255,255,0.4)'">
+                <i class="fas fa-arrow-left" style="font-size:0.7rem;margin-right:4px;"></i> Back to Main Site
+            </a>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+// Countdown
+(function() {
+    const launch = new Date();
+    launch.setDate(launch.getDate() + 14);
+
+    function updateCD() {
+        const now = new Date();
+        const diff = launch - now;
+        if (diff <= 0) return;
+        const days = Math.floor(diff / 86400000);
+        const hours = Math.floor((diff % 86400000) / 3600000);
+        const mins = Math.floor((diff % 3600000) / 60000);
+        const secs = Math.floor((diff % 60000) / 1000);
+        document.getElementById('cd-days').textContent = String(days).padStart(2,'0');
+        document.getElementById('cd-hours').textContent = String(hours).padStart(2,'0');
+        document.getElementById('cd-mins').textContent = String(mins).padStart(2,'0');
+        document.getElementById('cd-secs').textContent = String(secs).padStart(2,'0');
+    }
+
+    updateCD();
+    setInterval(updateCD, 1000);
+})();
+
+function submitCSForm(e) {
+    e.preventDefault();
+    const form = document.getElementById('cs-form');
+    const success = document.getElementById('cs-success');
+    const btn = document.getElementById('cs-notify-btn');
+    btn.textContent = '...';
+    btn.disabled = true;
+    setTimeout(() => {
+        form.style.display = 'none';
+        success.style.display = 'block';
+    }, 1000);
+}
+
+// RTL btn
+(function() {
+    const btn = document.getElementById('cs-rtl-btn');
+    if (btn && localStorage.getItem('dr-rtl') === '1') btn.textContent = 'RTL';
+    if (btn) btn.addEventListener('click', function() {
+        const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+        this.textContent = isRTL ? 'LTR' : 'RTL';
+    });
+})();
+</script>
+</body>
+</html>
