@@ -199,7 +199,7 @@
                 <div class="footer-bottom">
                     <p>© ${CURRENT_YEAR} ${BRAND_NAME} Driving School. All rights reserved.</p>
                     <div class="footer-bottom-info">
-                        <a href="tel:+15552478900"><i class="fas fa-phone-alt" style="margin-right:5px;color:#4D8FFF;"></i> ${PHONE}</a>
+                        <a href="tel:+15552478900"><i class="fas fa-phone" style="margin-right:5px;color:#4D8FFF;"></i> ${PHONE}</a>
                         <span class="divider">|</span>
                         <a href="#">Privacy</a>
                         <span class="divider">|</span>
