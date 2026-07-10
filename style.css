@@ -824,7 +824,7 @@ input, textarea, select, button {
     background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/banner_services.png');
 }
 .page-hero.hero-instructors {
-    background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/hero_home1.png');
+    background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/banner_instructors.png');
 }
 .page-hero.hero-license {
     background-image: linear-gradient(rgba(13, 27, 62, 0.85), rgba(13, 27, 62, 0.85)), url('assets/license_process.png');

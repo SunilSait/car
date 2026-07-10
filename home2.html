@@ -158,28 +158,19 @@
 
         /* Horizontal scroll cards */
         .packages-scroll {
-            display: flex;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
             gap: 24px;
-            padding: 12px 8px 16px;
-            margin: -12px -8px 0;
-            overflow-x: auto;
-            scrollbar-width: thin;
-            scrollbar-color: var(--border) transparent;
-            scroll-snap-type: x mandatory;
+            padding: 12px 0 16px;
+            margin: 0;
         }
 
-        .packages-scroll::-webkit-scrollbar { height: 4px; }
-        .packages-scroll::-webkit-scrollbar-track { background: transparent; }
-        .packages-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
-
         .scroll-pkg-card {
-            flex-shrink: 0;
-            width: 300px;
+            width: 100%;
             background: var(--surface);
             border: 1.5px solid var(--border);
             border-radius: var(--radius-xl);
             padding: 28px;
-            scroll-snap-align: start;
             transition: var(--transition);
         }
 
@@ -244,11 +235,12 @@
 
         /* License timeline */
         .timeline {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
+            display: flex;
+            flex-wrap: wrap;
             gap: 0;
             position: relative;
             margin-top: 48px;
+            justify-content: center;
         }
 
         .timeline::before {
@@ -278,6 +270,7 @@
             padding: 0 12px;
             position: relative;
             z-index: 2;
+            flex: 0 1 20%;
         }
 
         .timeline-dot {
@@ -361,13 +354,27 @@
             .magazine-grid { grid-template-columns: 1fr; }
             .magazine-item-large { grid-column: span 1; }
             .magazine-item-large img { aspect-ratio: 16/7; }
-            .timeline { grid-template-columns: repeat(3, 1fr); }
+            .timeline { row-gap: 32px; }
+            .timeline-step { flex: 0 1 calc(33.333% - 14px); }
             .timeline::before, .timeline::after { display: none; }
+            .packages-scroll { grid-template-columns: repeat(2, 1fr); }
         }
 
         @media (max-width: 768px) {
             .hero2-inner { padding: 80px 16px 50px; }
-            .timeline { grid-template-columns: repeat(2, 1fr); }
+            .timeline-step { flex: 0 1 calc(50% - 10px); }
+            .packages-scroll {
+                margin: 0;
+                padding: 12px 0 16px;
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 580px) {
+            .packages-scroll {
+                grid-template-columns: 1fr;
+            }
         }
 
         @media (max-width: 420px) {
@@ -378,8 +385,14 @@
                 white-space: nowrap;
             }
             .hero2-title { font-size: 2.2rem; }
-            .timeline { grid-template-columns: 1fr; }
+            .timeline-step { flex: 0 1 100%; }
             .trust-badges { flex-direction: column; }
+            .packages-scroll {
+                margin: 0;
+                padding: 12px 0 16px;
+                width: 100%;
+                max-width: 100%;
+            }
         }
     </style>
 </head>
@@ -505,7 +518,7 @@
         <div class="section-header">
             <div class="section-badge animate-on-scroll"><i class="fas fa-layer-group"></i> Lesson Packages</div>
             <h2 id="pp-heading" class="animate-on-scroll delay-1">Premium Packages<br><span style="color:var(--primary)">Designed for You</span></h2>
-            <p class="animate-on-scroll delay-2">Swipe through our curated packages — each designed to take you from learner to licensed driver.</p>
+            <p class="animate-on-scroll delay-2">Explore our curated packages — each designed to take you from learner to licensed driver.</p>
         </div>
 
         <div class="packages-scroll animate-on-scroll">
@@ -559,7 +572,7 @@
 
         <div class="magazine-grid animate-on-scroll">
             <div class="magazine-item-large">
-                <img src="assets/about_team.png" alt="DriveReady instructor team" loading="lazy">
+                <img src="assets/driveready_team.png" alt="DriveReady instructor team" loading="lazy">
                 <div class="magazine-item-overlay">
                     <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
                         <span class="badge badge-primary">Team</span>
@@ -571,10 +584,10 @@
             </div>
 
             <div class="magazine-item-sm">
-                <img src="assets/instructor_1.png" alt="Marcus Davis, Senior Instructor" loading="lazy">
+                <img src="assets/liam_vance.png" alt="Liam Vance, Senior Instructor" loading="lazy">
                 <div style="padding:18px;">
-                    <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:3px;">Marcus Davis</h4>
-                    <p style="font-size:0.78rem;color:var(--primary);font-weight:600;margin-bottom:8px;">Senior Instructor · 10 yrs</p>
+                    <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:3px;">Liam Vance</h4>
+                    <p style="font-size:0.78rem;color:var(--primary);font-weight:600;margin-bottom:8px;">Senior Instructor · 12 yrs</p>
                     <div style="display:flex;gap:4px;color:var(--warning);font-size:0.75rem;margin-bottom:10px;">
                         <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                         <span style="color:var(--text-muted);margin-left:4px;">4.9</span>
@@ -649,7 +662,7 @@
                 <div class="testimonial-stars">
                     <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                 </div>
-                <p class="testimonial-text">"I was so nervous before my first lesson, but Marcus made me feel completely at ease. Passed my road test on the first try! The online booking made everything so convenient."</p>
+                <p class="testimonial-text">"I was so nervous before my first lesson, but Liam made me feel completely at ease. Passed my road test on the first try! The online booking made everything so convenient."</p>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar"><img src="assets/student_1.png" alt="Jamie Lewis"></div>
                     <div class="testimonial-author-info">

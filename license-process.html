@@ -73,8 +73,8 @@
             color: var(--primary);
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
-        .requirements-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-        .req-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 24px; transition: var(--transition); }
+        .requirements-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .req-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 24px; transition: var(--transition); width: calc(33.333% - 14px); flex-shrink: 0; }
         .req-card:hover { border-color: var(--primary); box-shadow: var(--shadow-md); }
         .quick-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
         .quick-fact-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 24px; text-align: center; transition: var(--transition); }
@@ -82,12 +82,12 @@
         .quick-fact-icon { font-size: 1.8rem; margin-bottom: 10px; }
         .quick-fact-label { font-size: 0.75rem; color: var(--text-muted); margin-bottom: 4px; }
         .quick-fact-value { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; color: var(--text-dark); font-size: 1.1rem; }
-        @media (max-width: 1024px) { .requirements-grid { grid-template-columns: repeat(2, 1fr); } .quick-facts { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 1024px) { .req-card { width: calc(50% - 10px); } .quick-facts { grid-template-columns: repeat(2, 1fr); } }
         @media (max-width: 768px) {
             .process-step-block { grid-template-columns: 1fr; gap: 16px; }
             .step-number-big { width: 56px; height: 56px; font-size: 1.3rem; }
             .step-requirements { grid-template-columns: 1fr; }
-            .requirements-grid { grid-template-columns: 1fr; }
+            .req-card { width: 100%; }
             .quick-facts { grid-template-columns: repeat(2, 1fr); }
         }
     </style>
@@ -112,23 +112,23 @@
     <div class="container">
         <div class="quick-facts">
             <div class="quick-fact-card animate-on-scroll">
-                <div class="quick-fact-icon">🪪</div>
+                <div class="quick-fact-icon" style="color:var(--primary);"><i class="fas fa-id-card"></i></div>
                 <div class="quick-fact-label">Minimum Age</div>
                 <div class="quick-fact-value">16 Years</div>
             </div>
             <div class="quick-fact-card animate-on-scroll delay-1">
-                <div class="quick-fact-icon">⏱️</div>
+                <div class="quick-fact-icon" style="color:var(--primary);"><i class="fas fa-clock"></i></div>
                 <div class="quick-fact-label">Required Hours</div>
-                <div class="quick-fact-value">45–60 Hours</div>
+                <div class="quick-fact-value">45 Hours</div>
             </div>
             <div class="quick-fact-card animate-on-scroll delay-2">
-                <div class="quick-fact-icon">📝</div>
+                <div class="quick-fact-icon" style="color:var(--primary);"><i class="fas fa-file-signature"></i></div>
                 <div class="quick-fact-label">Written Test</div>
-                <div class="quick-fact-value">50 Questions</div>
+                <div class="quick-fact-value">50 Marks</div>
             </div>
             <div class="quick-fact-card animate-on-scroll delay-3">
-                <div class="quick-fact-icon">🚗</div>
-                <div class="quick-fact-label">Road Test Duration</div>
+                <div class="quick-fact-icon" style="color:var(--primary);"><i class="fas fa-car"></i></div>
+                <div class="quick-fact-label">Road Test</div>
                 <div class="quick-fact-value">20–30 Min</div>
             </div>
         </div>
@@ -220,7 +220,7 @@
                 <div class="step-number-big" style="background:linear-gradient(135deg,var(--success),#16A34A);">5</div>
                 <div class="step-content">
                     <div class="step-timeline-pill" style="margin-bottom:10px;background:var(--success-bg);border-color:rgba(34,197,94,0.2);color:var(--success);"><i class="fas fa-trophy"></i> Goal!</div>
-                    <h3>Receive Your Full Driver's License 🎉</h3>
+                    <h3>Receive Your Full Driver's License <i class="fas fa-award" style="color:var(--warning);margin-left:4px;"></i></h3>
                     <p>Congratulations! After passing your road test, you'll receive your full driver's license. Download your DriveReady completion certificate from your student dashboard and celebrate this major milestone!</p>
                     <div class="step-requirements">
                         <div class="step-req-item"><i class="fas fa-check"></i> Collect your license from the DMV office</div>
@@ -243,7 +243,7 @@
         </div>
         <div class="requirements-grid">
             <div class="req-card animate-on-scroll">
-                <div style="font-size:1.5rem;margin-bottom:12px;">📋</div>
+                <div style="font-size:1.5rem;margin-bottom:12px;color:var(--primary);"><i class="fas fa-clipboard-list"></i></div>
                 <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:8px;">Documents Required</h4>
                 <ul style="display:flex;flex-direction:column;gap:7px;">
                     <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Birth certificate or passport</li>
@@ -253,7 +253,7 @@
                 </ul>
             </div>
             <div class="req-card animate-on-scroll delay-1">
-                <div style="font-size:1.5rem;margin-bottom:12px;">⏱️</div>
+                <div style="font-size:1.5rem;margin-bottom:12px;color:var(--primary);"><i class="fas fa-road"></i></div>
                 <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:8px;">Required Practice Hours</h4>
                 <ul style="display:flex;flex-direction:column;gap:7px;">
                     <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Minimum 45 total hours</li>
@@ -263,7 +263,7 @@
                 </ul>
             </div>
             <div class="req-card animate-on-scroll delay-2">
-                <div style="font-size:1.5rem;margin-bottom:12px;">💰</div>
+                <div style="font-size:1.5rem;margin-bottom:12px;color:var(--primary);"><i class="fas fa-wallet"></i></div>
                 <h4 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:var(--text-dark);margin-bottom:8px;">Typical Costs</h4>
                 <ul style="display:flex;flex-direction:column;gap:7px;">
                     <li style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--text-body);"><i class="fas fa-check" style="color:var(--success);font-size:0.75rem;"></i> Learner's permit fee: ~$35</li>
@@ -276,63 +276,12 @@
     </div>
 </section>
 
-<!-- ===== TESTIMONIALS ===== -->
-<section class="section" id="testimonials" aria-labelledby="testimonials-heading">
-    <div class="container">
-        <div class="section-header text-center">
-            <div style="font-size:0.75rem;color:var(--primary);font-weight:700;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:6px;">Success Stories</div>
-            <h2 id="testimonials-heading" class="animate-on-scroll delay-1">What Our Students<br><span style="color:var(--primary)">Are Saying</span></h2>
-        </div>
-        <div class="testimonials-grid">
-            <div class="testimonial-card animate-on-scroll">
-                <div class="testimonial-stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                </div>
-                <p class="testimonial-text">"I was so nervous before my first lesson, but Marcus made me feel completely at ease. Passed my road test on the first try! The online booking made everything so convenient."</p>
-                <div class="testimonial-author">
-                    <div class="testimonial-avatar"><img src="assets/student_1.png" alt="Jamie Lewis"></div>
-                    <div class="testimonial-author-info">
-                        <h4>Jamie Lewis</h4>
-                        <p>Licensed Driver · 3 months ago</p>
-                    </div>
-                </div>
-            </div>
 
-            <div class="testimonial-card animate-on-scroll delay-1">
-                <div class="testimonial-stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                </div>
-                <p class="testimonial-text">"Sarah was incredibly patient with me. I had tried other schools before but DriveReady's made all the difference. The dashboard to track my progress was a great touch!"</p>
-                <div class="testimonial-author">
-                    <div class="testimonial-avatar"><img src="assets/student_2.png" alt="Aisha Patel"></div>
-                    <div class="testimonial-author-info">
-                        <h4>Aisha Patel</h4>
-                        <p>Licensed Driver · 1 month ago</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="testimonial-card animate-on-scroll delay-2">
-                <div class="testimonial-stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                </div>
-                <p class="testimonial-text">"The Complete Package was worth every penny. Robert took me through every scenario I needed. Booked everything online, got reminders, and tracked my hours — super professional!"</p>
-                <div class="testimonial-author">
-                    <div class="testimonial-avatar"><img src="assets/student_3.png" alt="Tom Kowalski"></div>
-                    <div class="testimonial-author-info">
-                        <h4>Tom Kowalski</h4>
-                        <p>Licensed Driver · 2 weeks ago</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 
 <!-- CTA -->
 <section class="cta-section" aria-label="License process CTA">
     <div class="container">
-        <img src="assets/license_process.png" alt="Driver's license and car keys" style="width:200px;height:auto;border-radius:var(--radius-xl);margin:0 auto 32px;box-shadow:var(--shadow-xl);" class="animate-on-scroll" loading="lazy">
+        <img src="assets/license_process_cta.png" alt="Driver's license and car keys" style="width:200px;height:auto;border-radius:var(--radius-xl);margin:0 auto 32px;box-shadow:var(--shadow-xl);" class="animate-on-scroll" loading="lazy">
         <h2 class="animate-on-scroll" style="color:#fff;">Ready to Start<br><span style="color:#4D8FFF;">Your License Journey?</span></h2>
         <p class="animate-on-scroll delay-1">Book your first lesson today and let DriveReady guide you through every single step.</p>
         <div class="cta-actions animate-on-scroll delay-2">
