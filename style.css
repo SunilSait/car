@@ -332,6 +332,16 @@ input, textarea, select, button {
     flex-shrink: 0;
 }
 
+.nav-actions .btn {
+    height: 38px;
+    padding: 0 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    line-height: 1;
+}
+
 .nav-icon-btn {
     width: 38px;
     height: 38px;
@@ -1433,6 +1443,16 @@ textarea.form-input {
     gap: 8px;
 }
 
+.dash-topbar-actions .btn {
+    height: 36px;
+    padding: 0 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    line-height: 1;
+}
+
 .dash-icon-btn {
     width: 36px;
     height: 36px;
@@ -2032,6 +2052,92 @@ textarea.form-input {
 .pricing-features li.disabled { color: var(--text-light); }
 .pricing-features li.disabled i { color: var(--text-light); }
 
+/* Individual Lesson Special Offer Card */
+.pricing-individual-card {
+    max-width: 520px;
+    margin: 48px auto 0;
+    padding: 36px 32px 32px;
+    background: var(--surface);
+    border: 2px solid var(--primary);
+    border-radius: var(--radius-xl);
+    text-align: center;
+    position: relative;
+    box-shadow: 0 12px 36px var(--primary-glow), var(--shadow-md);
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.pricing-individual-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--primary-light), #FF8800);
+}
+
+.pricing-individual-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 45px var(--primary-glow), var(--shadow-lg);
+}
+
+.special-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: #fff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 6px 18px;
+    border-radius: var(--radius-full);
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px var(--primary-glow);
+}
+
+.pricing-individual-price {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1;
+    margin: 12px 0 6px;
+}
+
+.pricing-individual-price sup {
+    font-size: 1.2rem;
+    vertical-align: top;
+    margin-top: 6px;
+}
+
+.pricing-individual-features {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin: 18px 0 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-light);
+}
+
+.pricing-individual-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-body);
+}
+
+.pricing-individual-feature-item i {
+    color: var(--success);
+    font-size: 0.85rem;
+}
+
 /* ============================================
    CTA SECTION
    ============================================ */
@@ -2323,4 +2429,38 @@ textarea.form-input {
     background: var(--primary);
     border-color: var(--primary);
     color: #fff;
+}
+
+/* ============================================
+   RTL HERO 1 SUPPORT
+   ============================================ */
+html[dir="rtl"] .hero::before,
+[dir="rtl"] .hero::before {
+    left: 0 !important;
+    right: auto !important;
+    clip-path: polygon(0 0, 92% 0, 100% 100%, 0% 100%) !important;
+}
+
+html[dir="rtl"] .hero-left,
+[dir="rtl"] .hero-left {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    padding: 64px 40px 64px 60px !important;
+}
+
+html[dir="rtl"] .hero-stat-item,
+[dir="rtl"] .hero-stat-item {
+    text-align: right !important;
+}
+
+html[dir="rtl"] .hero-float-badge,
+[dir="rtl"] .hero-float-badge {
+    left: auto !important;
+    right: 10px !important;
+}
+
+html[dir="rtl"] .hero-float-badge-2,
+[dir="rtl"] .hero-float-badge-2 {
+    right: auto !important;
+    left: -20px !important;
 }

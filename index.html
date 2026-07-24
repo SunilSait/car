@@ -41,6 +41,38 @@
             margin-left: auto;
         }
 
+        /* ===== RTL SUPPORT FOR HERO 1 ===== */
+        html[dir="rtl"] .hero::before,
+        [dir="rtl"] .hero::before {
+            left: 0;
+            right: auto;
+            clip-path: polygon(0 0, 92% 0, 100% 100%, 0% 100%);
+        }
+
+        html[dir="rtl"] .hero-left,
+        [dir="rtl"] .hero-left {
+            margin-left: 0;
+            margin-right: auto;
+            padding: 64px 40px 64px 60px;
+        }
+
+        html[dir="rtl"] .hero-stat-item,
+        [dir="rtl"] .hero-stat-item {
+            text-align: right;
+        }
+
+        html[dir="rtl"] .hero-float-badge,
+        [dir="rtl"] .hero-float-badge {
+            left: auto;
+            right: 10px;
+        }
+
+        html[dir="rtl"] .hero-float-badge-2,
+        [dir="rtl"] .hero-float-badge-2 {
+            right: auto;
+            left: -20px;
+        }
+
         .hero-right {
             position: relative;
             z-index: 1;
